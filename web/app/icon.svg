@@ -5,5 +5,5 @@
   <path d="M34 34 C 47 20, 61 27, 54 41 C 47 34, 40 34, 34 39 Z" fill="#fffdf7" stroke="#1c1a17" stroke-width="3" stroke-linejoin="round"/>
   <!-- coin -->
   <circle cx="32" cy="34" r="15" fill="#7bd640" stroke="#1c1a17" stroke-width="3"/>
-  <text x="32" y="35" font-family="Verdana, Geneva, sans-serif" font-size="22" font-weight="bold" fill="#1c1a17" text-anchor="middle" dominant-baseline="central">$</text>
+  <path d="M32 24v20m5-16c-3-2-10-2-10 2 0 5 10 3 10 8 0 4-7 4-10 2" fill="none" stroke="#1c1a17" stroke-width="3" stroke-linecap="round"/>
 </svg>

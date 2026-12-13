@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Rate My Pricing — how confusing is that pricing page?";
+export const alt = "Rate My Pricing asks how confusing a pricing page is, with example scores of 100 for pricing clarity and agent easiness.";
 
 const PAPER = "#fdf6e8";
 const CARD = "#fffdf7";
@@ -117,18 +117,18 @@ export default async function Image() {
                   borderRadius: 999,
                   backgroundColor: "#ffb22e",
                   color: INK,
-                  fontSize: 22,
+                  fontSize: 30,
                   fontWeight: 800,
                   padding: "6px 18px",
                   fontFamily: displayFamily,
                 }}
               >
-                the pricing-page roast machine
+                Rate My Pricing
               </div>
-              <div style={{ display: "flex", flexWrap: "wrap", fontSize: 74, fontWeight: 800, color: INK, marginTop: 24, fontFamily: displayFamily, lineHeight: 1.04 }}>
-                <span style={{ display: "flex" }}>How&nbsp;</span>
-                <span style={{ display: "flex", color: CORAL }}>confusing</span>
-                <span style={{ display: "flex" }}>&nbsp;is that pricing page?</span>
+              <div style={{ display: "flex", flexDirection: "column", fontSize: 74, fontWeight: 800, color: INK, marginTop: 24, fontFamily: displayFamily, lineHeight: 1.04 }}>
+                <div style={{ display: "flex" }}>How&nbsp;<span style={{ color: CORAL }}>confusing</span></div>
+                <div>is that</div>
+                <div>pricing page?</div>
               </div>
             </div>
             <div style={{ display: "flex", fontSize: 24, fontWeight: 700, color: INK }}>ratemypricing.vercel.app</div>
