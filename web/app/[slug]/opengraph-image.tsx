@@ -5,7 +5,7 @@ import { scoreColor, pricingLabel, agentLabel, hostOf } from "@/lib/format";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Rate My Pricing — score card";
+export const alt = "Rate My Pricing report with a pricing summary and scores for clarity and ease of parsing.";
 
 // ISR-cache the rendered card so a single pre-warm serves crawlers a cached PNG for a day.
 export const revalidate = 86400;

@@ -22,21 +22,25 @@ const mono = Space_Mono({
   weight: ["400", "700"],
 });
 
+const title = "Rate My Pricing";
+const description =
+  "Paste a pricing page URL to see how clear the prices are, how easily an AI agent can read them, and how the page ranks on the leaderboard.";
+
 export const metadata: Metadata = {
-  title: "Rate My Pricing — how confusing is that pricing page?",
-  description:
-    "Paste any pricing page URL and an AI agent rates how clear the pricing is and how easy it was to parse. Two scores, leaderboards, and a little confetti.",
+  metadataBase: new URL("https://ratemypricing.vercel.app"),
+  alternates: { canonical: "./" },
+  title: "Rate My Pricing | How confusing is that pricing page?",
+  description,
   openGraph: {
-    title: "Rate My Pricing",
-    description:
-      "An AI agent reads pricing pages and scores how clear they are. Find the worst offenders.",
+    title,
+    description,
+    url: "./",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rate My Pricing",
-    description:
-      "An AI agent reads pricing pages and scores how clear they are. Find the worst offenders.",
+    title,
+    description,
   },
 };
 
