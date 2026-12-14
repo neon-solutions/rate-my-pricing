@@ -11,7 +11,7 @@ export default function Header() {
           </span>
         </Link>
         <a
-          href="https://github.com/andrelandgraf/rate-my-pricing"
+          href="https://github.com/neon-solutions/rate-my-pricing"
           target="_blank"
           rel="noreferrer"
           className="chip text-sm hover:bg-marigold transition-colors"
